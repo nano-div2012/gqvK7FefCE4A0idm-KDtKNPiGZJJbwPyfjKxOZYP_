@@ -1,6 +1,9 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
+  "appName": "The Terror Ambacong",
+  "packageName": "com.web2apk.theterrorambacongdxsu",
   "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "permissions": [
+    "notification",
+    "wake_lock"
+  ]
 }
